@@ -2,11 +2,10 @@
   <img src="./banner.png" alt="Isabella Ramalho Daniel banner" width="100%">
 </p>
 
-<br>
 
 # Hi, I'm Isabella! ⭐
 
-**Junior Data Analyst | Based in Portugal 🇵🇹**
+**Based in Portugal | Open to new opportunities**
 
 *"Keep moving forward."*
 
