@@ -51,9 +51,12 @@ I may be at the beginning of my career in Data Analytics, but I know this is a p
 
 | Project | Main skills |
 |---|---|
-| [Los Angeles Restaurant Market Analysis](https://github.com/ramalhoisa/sprint10-analise-restaurantes) | Market Research & Data Storytelling |
-| [Video Game Sales Analysis](https://github.com/ramalhoisa/analise-vendas-videojogos) | Statistical Analysis & Market Trends |
-| [Vehicle Market Analysis](https://github.com/ramalhoisa/analise-anuncios-veiculos) | Python, Streamlit & Data Visualisation |
+| [YouTube TrendScope](https://github.com/ramalhoisa/youtube-trending-video-analysis) | Business Intelligence & Tableau |
+| [User Behaviour and Conversion Funnel Analysis](https://github.com/ramalhoisa/user-behaviour-conversion-analysis) | Product Analytics & A/A/B Testing |
+| [Los Angeles Restaurant Market Analysis](https://github.com/ramalhoisa/los-angeles-restaurant-market-analysis) | Market Research & Data Storytelling |
+| [Video Game Sales Analysis](https://github.com/ramalhoisa/video-game-sales-analysis) | Market & Sales Analytics |
+| [Vehicle Market Analysis](https://github.com/ramalhoisa/vehicle-market-analysis) | Python, Streamlit & Data Visualisation |
+
 
 ## Future goals
 
